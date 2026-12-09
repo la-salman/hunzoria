@@ -228,8 +228,8 @@ def render(src: str, page_name: str, nav_items: str, footer: str) -> str:
 
     # 4a. Logo still carried the template's brand in title/alt attributes.
     src = re.sub(
-        r'<a href="index\.html" title="Treker"><img src="images/logo\.svg" alt="[^"]*" title="Treker"></a>',
-        '<a href="index.html" title="Hunzoria"><img src="images/logo.svg" alt="Hunzoria" title="Hunzoria"></a>',
+        r'<a href="index\.html" title="Treker"><img src="images/logo-3-web\.webp" alt="[^"]*" title="Treker"></a>',
+        '<a href="index.html" title="Hunzoria"><img src="images/logo-3-web.webp" alt="Hunzoria" title="Hunzoria"></a>',
         src,
     )
 

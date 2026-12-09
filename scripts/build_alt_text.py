@@ -63,7 +63,7 @@ CONTENT = {
     "europe-map": "Regional map",
     "asia-map": "Regional map",
     "north-america-map": "Regional map",
-    "logo.svg": "Hunzoria",
+    "logo-3-web.webp": "Hunzoria",
     "sponsor-": "Partner logo",
     "about-thumb-": "Hunzoria guides in the mountains",
 }
@@ -73,7 +73,7 @@ IMG = re.compile(r'<img\b[^>]*>')
 # Images visible the moment a page opens. These load immediately; everything
 # else gets loading="lazy" so the browser only fetches it when the visitor
 # scrolls near it.
-ABOVE_FOLD = ("logo.svg", "menu-icon", "main-slider/")
+ABOVE_FOLD = ("logo-3-web.webp", "menu-icon", "main-slider/")
 
 
 _SIZE_CACHE: dict = {}

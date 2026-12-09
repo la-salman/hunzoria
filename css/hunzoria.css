@@ -172,3 +172,59 @@ img.lazy-fade.lazy-done {
     .wow { animation: none !important; visibility: visible !important; }
     img.lazy-fade { transition: none; }
 }
+
+/* --------------------------------------------------------------------------
+   Brand logo (images/logo-3-web.webp, horizontal lockup ~5.1:1)
+   The theme sized the logo for its own small wordmark; these heights keep
+   the "ADVENTURES" line legible while fitting beside the nav and buttons.
+   -------------------------------------------------------------------------- */
+.main-header .main-box .logo-box {
+    padding: 30px 0;
+}
+
+.main-header .main-box .logo-box .logo img {
+    height: 60px;
+    width: auto;
+}
+
+.fixed-header .main-box .logo-box {
+    padding: 20px 0;
+}
+
+.fixed-header .main-box .logo-box .logo img {
+    height: 50px;
+}
+
+.hidden-bar .nav-logo-box img {
+    max-height: none;
+    height: 48px;
+    width: auto;
+}
+
+.main-footer .info-section .footer-logo img,
+.footer-two .footer-logo img {
+    height: 64px;
+    width: auto;
+}
+
+@media only screen and (max-width: 1339px) {
+    .main-header .main-box .logo-box .logo img { height: 52px; }
+    .fixed-header .main-box .logo-box .logo img { height: 46px; }
+}
+
+@media only screen and (max-width: 767px) {
+    .main-header .main-box .logo-box .logo img { height: 40px; }
+    .fixed-header .main-box .logo-box .logo img { height: 38px; }
+}
+
+/* Phones: the lockup, Book Now and the menu toggle must share one row */
+@media only screen and (max-width: 479px) {
+    .main-header .main-box .logo-box { padding: 35px 0; }
+    .main-header .main-box .logo-box .logo img,
+    .fixed-header .main-box .logo-box .logo img {
+        height: 30px;
+        max-width: calc(100vw - 230px);
+        object-fit: contain;
+        object-position: left center;
+    }
+}
