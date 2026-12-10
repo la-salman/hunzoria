@@ -303,3 +303,30 @@ img.lazy-fade.lazy-done {
 @media only screen and (max-width: 575px) {
     .trending-destinations .dest-block-one .image-box img { height: 240px; }
 }
+
+/* Footer (every page): mountain photo along the bottom with a dark tint,
+   so the footer text and links switch to white. The logo is dark
+   artwork, so in the footer it is shown as a solid white silhouette. */
+.footer-two {
+    color: rgba(255, 255, 255, 0.85);
+}
+.footer-two .bg-layer::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10, 30, 34, 0.80) 0%, rgba(10, 30, 34, 0.55) 60%, rgba(10, 30, 34, 0.35) 100%);
+}
+.footer-two .upper-section h6 {
+    color: #ffffff;
+}
+.footer-two .upper-section .links li a,
+.footer-two .info-block ul li a {
+    color: rgba(255, 255, 255, 0.85);
+}
+.footer-two .upper-section .links li a:hover,
+.footer-two .info-block ul li a:hover {
+    color: #1DC5CE;
+}
+.footer-two .footer-logo img {
+    filter: brightness(0) invert(1);
+}
