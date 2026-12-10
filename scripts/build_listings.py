@@ -263,12 +263,15 @@ def masonry_destinations(destinations: list[dict], counts: dict[str, int]) -> st
     return "\n".join(out)
 
 
-def team_card(person: dict) -> str:
+def team_card(person: dict, grid: bool = True) -> str:
     """Guide card. Shipped as six 'Andree Hoy / Tour Guide' cards whose photo,
     name and call button all pointed at href="#"."""
     i = " " * 20
+    # Inside an Owl carousel the slide supplies the width. Bootstrap column
+    # classes on top of that shrink each card to a third of its slide.
+    cols = " col-lg-4 col-md-6 col-sm-12" if grid else ""
     return f"""{i}<!--Block-->
-{i}<div class="team-block-one col-lg-4 col-md-6 col-sm-12">
+{i}<div class="team-block-one{cols}">
 {i}    <div class="inner-box">
 {i}        <div class="image-box">
 {i}            <div class="image"><a href="team-member.html"><img src="{esc(person['image'])}" alt="{esc(person['name'])}, {esc(person['role'])}" title="{esc(person['name'])}"></a></div>
@@ -394,12 +397,12 @@ def build(check_only: bool) -> int:
 
     # ---- team cards -----------------------------------------------------
     team = load("team.json")["team"]
-    cards = "\n".join(team_card(p) for p in team)
     for name, container in (
         ("team.html", "row clearfix"),
         ("about.html", "team-carousel"),
         ("team-member.html", "team-carousel"),
     ):
+        cards = "\n".join(team_card(p, grid=(container != "team-carousel")) for p in team)
         src = (ROOT / name).read_text(encoding="utf-8")
         occurrence = _grid_index(src, "team-block-one", container)
         src = replace_inner(src, container, cards, occurrence=occurrence)

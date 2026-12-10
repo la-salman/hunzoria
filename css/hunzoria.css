@@ -336,3 +336,33 @@ img.lazy-fade.lazy-done {
 .facts-section .image-layer::before {
     background: rgba(16, 34, 27, 0.40);
 }
+
+/* About page: same large panel as the homepage About photo (874x619, square
+   corners), anchored to the right of its column and reaching toward the left
+   edge. Stacked layouts (tablet/phone) show it full width instead. */
+.about-three .image-col .image-box {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 80px;
+}
+.about-three .image-col .image-box img {
+    display: block;
+    flex: 0 0 auto;
+    width: 874px;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 874 / 619;
+    object-fit: cover;
+}
+@media only screen and (max-width: 991px) {
+    .about-three .image-col .image-box { display: block; padding-right: 0; }
+    .about-three .image-col .image-box img { width: 100%; max-width: 100%; }
+}
+
+/* About quote: no portrait or signature, so drop the space reserved for them
+   and give the attribution a teal accent bar instead. */
+.about-three .text-col .quote-box .quote-info {
+    padding-left: 18px;
+    min-height: 0;
+    border-left: 3px solid #1DC5CE;
+}
