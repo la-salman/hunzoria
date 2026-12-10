@@ -330,3 +330,9 @@ img.lazy-fade.lazy-done {
 .footer-two .footer-logo img {
     filter: brightness(0) invert(1);
 }
+
+/* Facts band ("Are you ready to travel?"): a light tint so the white text
+   stays readable over photo backgrounds. */
+.facts-section .image-layer::before {
+    background: rgba(16, 34, 27, 0.40);
+}

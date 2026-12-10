@@ -102,7 +102,7 @@
         { "day": "Day 7", "title": "Astore to Skardu", "text": "Return leg with a stop at Manthokha waterfall." },
         { "day": "Day 8", "title": "Depart Skardu", "text": "Transfer for onward flights or the Skardu-Islamabad road." }
       ],
-      "gallery": ["images/resource/tours/gallery/skardu-deosai-expedition-1.webp", "images/resource/tours/gallery/skardu-deosai-expedition-2.webp", "images/resource/tours/gallery/skardu-deosai-expedition-3.webp", "images/resource/tours/gallery/skardu-deosai-expedition-4.webp", "images/resource/tours/gallery/skardu-deosai-expedition-5.webp", "images/resource/tours/gallery/skardu-deosai-expedition-6.webp"]
+      "gallery": ["images/resource/tours/gallery/skardu-deosai-expedition-1.webp", "images/resource/tours/gallery/skardu-deosai-expedition-2.webp", "images/resource/tours/gallery/skardu-deosai-expedition-3.webp", "images/resource/tours/gallery/skardu-deosai-expedition-4.webp", "images/resource/tours/gallery/skardu-deosai-expedition-5.webp", "images/resource/tours/gallery/skardu-deosai-expedition-6.webp", "images/resource/tours/gallery/skardu-deosai-expedition-7.webp"]
     },
     {
       "slug": "fairy-meadows-nanga-parbat",
@@ -149,7 +149,7 @@
         { "day": "Day 5", "title": "Gilgit and Rakaposhi viewpoint", "text": "Gentler day - Gilgit bazaar, the Kargah Buddha carving, and the Rakaposhi viewpoint." },
         { "day": "Day 6", "title": "Depart Gilgit", "text": "Transfer to the airport or the road south." }
       ],
-      "gallery": ["images/resource/tours/gallery/fairy-meadows-nanga-parbat-1.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-2.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-3.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-4.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-5.webp"]
+      "gallery": ["images/resource/tours/gallery/fairy-meadows-nanga-parbat-1.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-2.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-3.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-4.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-5.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-6.webp"]
     },
     {
       "slug": "rakaposhi-base-camp-trek",
@@ -366,7 +366,7 @@
         { "day": "Day 17", "title": "Askole to Skardu", "text": "Jeep back to Skardu. Hot shower, real bed." },
         { "day": "Day 18", "title": "Depart Skardu", "text": "Fly or drive out." }
       ],
-      "gallery": ["images/resource/tours/gallery/k2-base-camp-concordia-1.webp", "images/resource/tours/gallery/k2-base-camp-concordia-2.webp", "images/resource/tours/gallery/k2-base-camp-concordia-3.webp", "images/resource/tours/gallery/k2-base-camp-concordia-4.webp", "images/resource/tours/gallery/k2-base-camp-concordia-5.webp", "images/resource/tours/gallery/k2-base-camp-concordia-6.webp"]
+      "gallery": ["images/resource/tours/gallery/k2-base-camp-concordia-1.webp", "images/resource/tours/gallery/k2-base-camp-concordia-2.webp", "images/resource/tours/gallery/k2-base-camp-concordia-3.webp", "images/resource/tours/gallery/k2-base-camp-concordia-4.webp", "images/resource/tours/gallery/k2-base-camp-concordia-5.webp", "images/resource/tours/gallery/k2-base-camp-concordia-6.webp", "images/resource/tours/gallery/k2-base-camp-concordia-7.webp", "images/resource/tours/gallery/k2-base-camp-concordia-8.webp", "images/resource/tours/gallery/k2-base-camp-concordia-9.webp"]
     }
   ]
 }

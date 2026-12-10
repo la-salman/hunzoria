@@ -44,6 +44,18 @@ DECORATIVE = (
 
 # Descriptions for recurring content imagery.
 CONTENT = {
+    "gallery/attabad-lake": "Turquoise Attabad Lake below a rocky landslide ridge",
+    "gallery/naltar-skier": "A skier carving through spray on the slopes at Naltar",
+    "gallery/hussaini-bridge": "A visitor in a life jacket on the Hussaini suspension bridge",
+    "gallery/hopper-glacier": "The Hopper glacier seen from the trail above Nagar",
+    "gallery/blossom-season": "A blossoming tree above stone terraces in spring",
+    "gallery/phander-valley": "River and pine forest in the Phander valley",
+    "gallery/k2-from-baltoro": "K2 rising above the Baltoro glacier",
+    "gallery/batura-glacier": "The Batura glacier winding through the Karakoram",
+    "gallery/batura-meadow": "Stone huts on a meadow beside the Batura glacier",
+    "gallery/sheosar-lake": "Mountains reflected in Sheosar Lake on the Deosai plains",
+    "gallery/fairy-meadows-camp": "Camping among pines at Fairy Meadows",
+    "gallery/shimshal-camp": "Tents on the high pastures of the Shimshal pass",
     "news-": "Hunzoria journal article",
     "post-thumb-": "Journal article thumbnail",
     "testi-thumb-": "Hunzoria traveller",
