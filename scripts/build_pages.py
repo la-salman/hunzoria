@@ -177,7 +177,7 @@ def build() -> dict[str, str]:
                 "NAME": tour["name"],
                 "CRUMB_HREF": "tours.html",
                 "CRUMB_LABEL": "Tours",
-                "BANNER_IMAGE": tour["image"],
+                "BANNER_IMAGE": tour.get("banner", tour["image"]),
                 "LOCATION": dest["name"],
                 "META": f"{tour['duration']} · {tour['difficulty']}",
                 "CONTENT": body,
