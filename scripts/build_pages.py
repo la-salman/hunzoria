@@ -218,7 +218,7 @@ def build() -> dict[str, str]:
                 "NAME": dest["name"],
                 "CRUMB_HREF": "destinations.html",
                 "CRUMB_LABEL": "Destinations",
-                "BANNER_IMAGE": dest["image"],
+                "BANNER_IMAGE": dest.get("banner", dest["image"]),
                 "LOCATION": dest["name"],
                 "META": f"Best season: {dest['best_season']}",
                 "CONTENT": body,

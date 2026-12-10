@@ -23,6 +23,7 @@
       "best_season": "April - October",
       "altitude": "2,400 m",
       "image": "images/resource/destinations/hunza.webp",
+      "banner": "images/background/destinations/hunza-banner.webp",
       "summary": "Terraced orchards, two restored forts and the Karakoram Highway running straight through the middle of it. The valley most people mean when they say northern Pakistan.",
       "intro": [
         "Hunza sits at around 2,400 metres on the Karakoram Highway, with Rakaposhi on one side and Ultar Sar directly above Karimabad. The valley has been a trading corridor for centuries, and the two forts - Baltit and Altit - are the physical record of that.",
@@ -35,7 +36,7 @@
         "Passu Cones and the Hussaini suspension bridge",
         "Khunjerab Pass and the China border"
       ],
-      "gallery": ["images/resource/gallery-1.jpg", "images/resource/gallery-2.jpg", "images/resource/gallery-3.jpg"]
+      "gallery": ["images/resource/gallery/hunza-1.webp", "images/resource/gallery/hunza-2.webp", "images/resource/gallery/hunza-3.webp", "images/resource/gallery/hunza-4.webp"]
     },
     {
       "slug": "skardu",
@@ -44,6 +45,7 @@
       "best_season": "May - September",
       "altitude": "2,230 m",
       "image": "images/resource/destinations/skardu.webp",
+      "banner": "images/background/destinations/skardu-banner.webp",
       "summary": "Cold desert, lakes and the Indus. Skardu is the staging post for the Baltoro and the greatest concentration of high peaks anywhere on earth.",
       "intro": [
         "Baltistan is wider and drier than Hunza - sand dunes beside the Indus at 2,200 metres, and a hard, clear light. Skardu town is the base for everything in the region, including every expedition heading for K2 and the Baltoro glacier.",
@@ -56,7 +58,7 @@
         "Deosai Plains and Sheosar Lake",
         "The Baltoro glacier, Concordia and K2 base camp"
       ],
-      "gallery": ["images/resource/gallery-4.jpg", "images/resource/gallery-5.jpg", "images/resource/gallery-6.jpg"]
+      "gallery": ["images/resource/gallery/skardu-1.webp", "images/resource/gallery/skardu-2.webp", "images/resource/gallery/skardu-3.webp", "images/resource/gallery/skardu-4.webp", "images/resource/gallery/skardu-5.webp", "images/resource/gallery/skardu-6.webp"]
     },
     {
       "slug": "nagar",
@@ -65,6 +67,7 @@
       "best_season": "May - September",
       "altitude": "2,500 m",
       "image": "images/resource/destinations/nagar.webp",
+      "banner": "images/background/destinations/nagar-banner.webp",
       "summary": "Hunza's quieter neighbour across the river, and the way in to Rakaposhi base camp, the Hopper glacier and the Hispar route.",
       "intro": [
         "Nagar faces Hunza across the river and gets a fraction of the visitors, which is most of its appeal. It is a working agricultural valley with glaciers coming down almost to the road.",
@@ -77,7 +80,7 @@
         "Hispar glacier and the route towards Snow Lake",
         "Quieter villages and homestays"
       ],
-      "gallery": ["images/resource/gallery-10.jpg", "images/resource/gallery-11.jpg", "images/resource/gallery-12.jpg"]
+      "gallery": ["images/resource/gallery/nagar-1.webp", "images/resource/gallery/nagar-2.webp"]
     },
     {
       "slug": "ghizer",
@@ -98,7 +101,7 @@
         "Khalti Lake and Gupis",
         "The road west to Shandur Pass"
       ],
-      "gallery": ["images/resource/gallery-19.jpg", "images/resource/gallery-20.jpg", "images/resource/gallery-21.jpg"]
+      "gallery": ["images/resource/gallery/ghizer-1.webp", "images/resource/gallery/ghizer-2.webp", "images/resource/gallery/ghizer-3.webp", "images/resource/gallery/ghizer-4.webp"]
     },
     {
       "slug": "astore",
@@ -107,6 +110,7 @@
       "best_season": "July - September",
       "altitude": "2,600 m",
       "image": "images/resource/destinations/astore.webp",
+      "banner": "images/background/destinations/astore-banner.webp",
       "summary": "The southern gateway to the Deosai Plains, and the approach to Rama Lake beneath the eastern face of Nanga Parbat.",
       "intro": [
         "Astore branches south off the Karakoram Highway near Jaglot and climbs towards the Deosai Plains. It is the quieter of the two Deosai approaches, and the one that gives you Rama Lake and Rama meadow along the way.",
@@ -119,7 +123,7 @@
         "Sheosar Lake",
         "Minimarg and the Burzil valley"
       ],
-      "gallery": ["images/resource/gallery-7.jpg", "images/resource/gallery-8.jpg", "images/resource/gallery-13.jpg"]
+      "gallery": ["images/resource/gallery/astore-1.webp", "images/resource/gallery/astore-2.webp"]
     },
     {
       "slug": "fairy-meadows",
