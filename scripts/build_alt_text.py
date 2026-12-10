@@ -66,6 +66,7 @@ CONTENT = {
     "logo-3-web.webp": "Hunzoria",
     "sponsor-": "Partner logo",
     "about-thumb-": "Hunzoria guides in the mountains",
+    "about-best-travel": "Two skiers with their gear on a snowfield below snow-capped peaks",
 }
 
 IMG = re.compile(r'<img\b[^>]*>')

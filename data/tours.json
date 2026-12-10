@@ -18,7 +18,7 @@
       "altitude": "2,400 m",
       "price": "PKR 145,000",
       "price_note": "/person",
-      "image": "images/resource/tour-1.jpg",
+      "image": "images/resource/tours/hunza-valley-explorer.webp",
       "summary": "A week in the Hunza valley at an unhurried pace - Karimabad, Baltit and Altit forts, Attabad Lake, Passu Cones and the Hussaini suspension bridge, with time to actually sit and drink tea.",
       "intro": [
         "Hunza is the valley most people picture when they imagine northern Pakistan: terraced apricot orchards stacked against 7,000-metre peaks, and a pace of life that rewards staying still. This trip is built around that pace. We base ourselves in Karimabad for several nights rather than moving hotels every day, and take day trips out from there.",
@@ -65,7 +65,7 @@
       "altitude": "4,114 m",
       "price": "PKR 165,000",
       "price_note": "/person",
-      "image": "images/resource/tour-2.jpg",
+      "image": "images/resource/tours/skardu-deosai-expedition.webp",
       "summary": "Skardu, Shangrila and the Upper Kachura lakes, then over the Deosai Plains - the second-highest plateau in the world - with a night under canvas at Sheosar Lake.",
       "intro": [
         "Baltistan is a different landscape from Hunza: wider, drier, more lunar, with the Indus running through it and cold desert dunes outside Skardu town. This trip pairs the valley's lakes and forts with a crossing of the Deosai Plains, which sit above 4,000 metres and stay under snow for most of the year.",
@@ -113,7 +113,7 @@
       "altitude": "4,000 m",
       "price": "PKR 125,000",
       "price_note": "/person",
-      "image": "images/resource/tour-3.jpg",
+      "image": "images/resource/tours/fairy-meadows-nanga-parbat.webp",
       "summary": "The classic walk in to Fairy Meadows, then a day hike to Beyal camp and the base camp viewpoint beneath the Raikot face of Nanga Parbat - the ninth-highest mountain on earth.",
       "intro": [
         "Getting to Fairy Meadows is part of the story: a jeep track up from Raikot Bridge that is genuinely exposed, then an hour or two on foot or by mule to the meadow itself. What waits at the top is a grass shelf at 3,300 metres with Nanga Parbat filling the entire southern sky.",
@@ -159,7 +159,7 @@
       "altitude": "3,500 m",
       "price": "PKR 98,000",
       "price_note": "/person",
-      "image": "images/resource/tour-4.jpg",
+      "image": "images/resource/tours/rakaposhi-base-camp-trek.webp",
       "summary": "A short, steep trek from Minapin in Nagar up to Hapakun and Tagafari, with Rakaposhi and Diran rising straight out of the glacier in front of camp.",
       "intro": [
         "Rakaposhi base camp is one of the best short treks in the Karakoram: three days of walking gets you to a meadow at 3,500 metres looking directly at a 7,788-metre face. The climb from Minapin is unrelenting on the first day, and then it opens out.",
@@ -204,7 +204,7 @@
       "altitude": "2,800 m",
       "price": "PKR 32,000",
       "price_note": "/person",
-      "image": "images/resource/tour-5.jpg",
+      "image": "images/resource/tours/passu-glacier-hussaini-bridge.webp",
       "summary": "A short upper-Hunza break: the Passu Cones, a walk to the glacier snout, and a crossing of the Hussaini suspension bridge over the Hunza river.",
       "intro": [
         "If you only have a couple of days, this is the stretch of the Karakoram Highway to spend them on. Upper Hunza between Gulmit and Passu has the Cathedral Ridge - the Passu Cones - on one side and the Batura and Passu glaciers on the other.",
@@ -240,7 +240,7 @@
       "altitude": "4,693 m",
       "price": "PKR 55,000",
       "price_note": "/person",
-      "image": "images/resource/tour-6.jpg",
+      "image": "images/resource/tours/khunjerab-pass-border.webp",
       "summary": "Up the Karakoram Highway to Khunjerab Pass at 4,693 metres - the highest paved border crossing in the world - through the Khunjerab National Park.",
       "intro": [
         "The road to Khunjerab is the reason a lot of people come to Pakistan in the first place. From Sost the highway climbs steadily through the national park, past Himalayan ibex country, to the border marker on the pass itself.",

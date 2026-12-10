@@ -228,3 +228,64 @@ img.lazy-fade.lazy-done {
         object-position: left center;
     }
 }
+
+/* Homepage About: the cartoon is gone, so the photo fills the original
+   874x619 panel the template had there (absolutely placed, reaching toward
+   the left edge). The column needs an explicit height now, because the
+   cartoon used to provide it. object-fit crops the photo to the panel. */
+.about-us .image-col .inner {
+    min-height: 654px;              /* 35px top offset + 619px panel */
+}
+.about-us .image-col .bg-image img {
+    display: block;
+    width: 874px;
+    height: 619px;
+    object-fit: cover;
+}
+
+/* Tablets and phones: the columns stack, so show the photo full width. */
+@media only screen and (max-width: 991px) {
+    .about-us .image-col .inner {
+        min-height: 0;
+    }
+    .about-us .image-col .bg-image {
+        position: static;
+    }
+    .about-us .image-col .bg-image img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 874 / 619;
+    }
+}
+
+/* Homepage About: video thumbnail removed, so drop the space reserved for it
+   on the right of the checklist, and vertically centre photo and text. */
+.about-us .row {
+    align-items: center;
+}
+.about-us .text-col .inner {
+    padding-top: 0;
+}
+.about-us .image-col {
+    margin-bottom: 30px;
+}
+.about-us .text-col .lower-inner {
+    min-height: 0;
+    padding-right: 0;
+}
+
+/* Homepage "Most Popular Trekking": real mountain photo as the backdrop.
+   A soft dark tint keeps the white heading readable over the sky. */
+.popular-section .bg-layer {
+    background-position: center center;
+}
+.popular-section .bg-layer::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(16, 34, 27, 0.55) 0%, rgba(16, 34, 27, 0.35) 100%);
+}
+.popular-section .title-box h2 {
+    color: #ffffff;
+}
