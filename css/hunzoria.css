@@ -366,3 +366,44 @@ img.lazy-fade.lazy-done {
     min-height: 0;
     border-left: 3px solid #1DC5CE;
 }
+
+/* Booking sidebar widget: the group-size stepper used to be absolutely
+   positioned for a template layout where it sat inside a text field, so here
+   it floated up and overlapped the Send button. Make it a normal row that
+   matches the other fields, with a label. */
+.booking-widget .booking-form .group-size-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    padding: 0 12px 0 20px;
+    border: 1px solid rgba(255, 255, 255, 0.60);
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    font-weight: 500;
+}
+.booking-widget .booking-form .group-size-row .item-quantity {
+    position: static;
+}
+.booking-widget .booking-form .quantity-spinner {
+    height: 38px;
+}
+.booking-widget .booking-form .quantity-spinner input {
+    margin: 0 44px;
+    padding: 0 !important;
+    height: 38px !important;
+    line-height: 38px;
+}
+.booking-widget .booking-form .quantity-spinner .minus,
+.booking-widget .booking-form .quantity-spinner .plus {
+    border-color: rgba(255, 255, 255, 0.75);
+}
+.booking-widget .booking-form .quantity-spinner .minus:hover,
+.booking-widget .booking-form .quantity-spinner .plus:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+.booking-widget .booking-form .send-btn {
+    width: 100%;
+    margin-top: 6px;
+}
