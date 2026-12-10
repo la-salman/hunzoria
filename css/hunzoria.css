@@ -289,3 +289,17 @@ img.lazy-fade.lazy-done {
 .popular-section .title-box h2 {
     color: #ffffff;
 }
+
+/* Homepage "Trending Destinations": real photos come in one shape (3:2) but
+   the masonry cards are different widths. A fixed height per breakpoint keeps
+   every row level; object-fit crops each photo to its card. */
+.trending-destinations .dest-block-one .image-box img {
+    height: 370px;
+    object-fit: cover;
+}
+@media only screen and (max-width: 991px) {
+    .trending-destinations .dest-block-one .image-box img { height: 300px; }
+}
+@media only screen and (max-width: 575px) {
+    .trending-destinations .dest-block-one .image-box img { height: 240px; }
+}
