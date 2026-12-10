@@ -228,3 +228,182 @@ img.lazy-fade.lazy-done {
         object-position: left center;
     }
 }
+
+/* Homepage About: the cartoon is gone, so the photo fills the original
+   874x619 panel the template had there (absolutely placed, reaching toward
+   the left edge). The column needs an explicit height now, because the
+   cartoon used to provide it. object-fit crops the photo to the panel. */
+.about-us .image-col .inner {
+    min-height: 654px;              /* 35px top offset + 619px panel */
+}
+.about-us .image-col .bg-image img {
+    display: block;
+    width: 874px;
+    height: 619px;
+    object-fit: cover;
+}
+
+/* Tablets and phones: the columns stack, so show the photo full width. */
+@media only screen and (max-width: 991px) {
+    .about-us .image-col .inner {
+        min-height: 0;
+    }
+    .about-us .image-col .bg-image {
+        position: static;
+    }
+    .about-us .image-col .bg-image img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        aspect-ratio: 874 / 619;
+    }
+}
+
+/* Homepage About: video thumbnail removed, so drop the space reserved for it
+   on the right of the checklist, and vertically centre photo and text. */
+.about-us .row {
+    align-items: center;
+}
+.about-us .text-col .inner {
+    padding-top: 0;
+}
+.about-us .image-col {
+    margin-bottom: 30px;
+}
+.about-us .text-col .lower-inner {
+    min-height: 0;
+    padding-right: 0;
+}
+
+/* Homepage "Most Popular Trekking": real mountain photo as the backdrop.
+   A soft dark tint keeps the white heading readable over the sky. */
+.popular-section .bg-layer {
+    background-position: center center;
+}
+.popular-section .bg-layer::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(16, 34, 27, 0.55) 0%, rgba(16, 34, 27, 0.35) 100%);
+}
+.popular-section .title-box h2 {
+    color: #ffffff;
+}
+
+/* Homepage "Trending Destinations": real photos come in one shape (3:2) but
+   the masonry cards are different widths. A fixed height per breakpoint keeps
+   every row level; object-fit crops each photo to its card. */
+.trending-destinations .dest-block-one .image-box img {
+    height: 370px;
+    object-fit: cover;
+}
+@media only screen and (max-width: 991px) {
+    .trending-destinations .dest-block-one .image-box img { height: 300px; }
+}
+@media only screen and (max-width: 575px) {
+    .trending-destinations .dest-block-one .image-box img { height: 240px; }
+}
+
+/* Footer (every page): mountain photo along the bottom with a dark tint,
+   so the footer text and links switch to white. The logo is dark
+   artwork, so in the footer it is shown as a solid white silhouette. */
+.footer-two {
+    color: rgba(255, 255, 255, 0.85);
+}
+.footer-two .bg-layer::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10, 30, 34, 0.80) 0%, rgba(10, 30, 34, 0.55) 60%, rgba(10, 30, 34, 0.35) 100%);
+}
+.footer-two .upper-section h6 {
+    color: #ffffff;
+}
+.footer-two .upper-section .links li a,
+.footer-two .info-block ul li a {
+    color: rgba(255, 255, 255, 0.85);
+}
+.footer-two .upper-section .links li a:hover,
+.footer-two .info-block ul li a:hover {
+    color: #1DC5CE;
+}
+.footer-two .footer-logo img {
+    filter: brightness(0) invert(1);
+}
+
+/* Facts band ("Are you ready to travel?"): a light tint so the white text
+   stays readable over photo backgrounds. */
+.facts-section .image-layer::before {
+    background: rgba(16, 34, 27, 0.40);
+}
+
+/* About page: same large panel as the homepage About photo (874x619, square
+   corners), anchored to the right of its column and reaching toward the left
+   edge. Stacked layouts (tablet/phone) show it full width instead. */
+.about-three .image-col .image-box {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 80px;
+}
+.about-three .image-col .image-box img {
+    display: block;
+    flex: 0 0 auto;
+    width: 874px;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 874 / 619;
+    object-fit: cover;
+}
+@media only screen and (max-width: 991px) {
+    .about-three .image-col .image-box { display: block; padding-right: 0; }
+    .about-three .image-col .image-box img { width: 100%; max-width: 100%; }
+}
+
+/* About quote: no portrait or signature, so drop the space reserved for them
+   and give the attribution a teal accent bar instead. */
+.about-three .text-col .quote-box .quote-info {
+    padding-left: 18px;
+    min-height: 0;
+    border-left: 3px solid #1DC5CE;
+}
+
+/* Booking sidebar widget: the group-size stepper used to be absolutely
+   positioned for a template layout where it sat inside a text field, so here
+   it floated up and overlapped the Send button. Make it a normal row that
+   matches the other fields, with a label. */
+.booking-widget .booking-form .group-size-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    padding: 0 12px 0 20px;
+    border: 1px solid rgba(255, 255, 255, 0.60);
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.25);
+    color: #ffffff;
+    font-weight: 500;
+}
+.booking-widget .booking-form .group-size-row .item-quantity {
+    position: static;
+}
+.booking-widget .booking-form .quantity-spinner {
+    height: 38px;
+}
+.booking-widget .booking-form .quantity-spinner input {
+    margin: 0 44px;
+    padding: 0 !important;
+    height: 38px !important;
+    line-height: 38px;
+}
+.booking-widget .booking-form .quantity-spinner .minus,
+.booking-widget .booking-form .quantity-spinner .plus {
+    border-color: rgba(255, 255, 255, 0.75);
+}
+.booking-widget .booking-form .quantity-spinner .minus:hover,
+.booking-widget .booking-form .quantity-spinner .plus:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+.booking-widget .booking-form .send-btn {
+    width: 100%;
+    margin-top: 6px;
+}

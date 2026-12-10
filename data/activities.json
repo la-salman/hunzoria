@@ -12,7 +12,7 @@
       "location": "Upper Hunza",
       "duration": "Half day",
       "price": "PKR 4,500",
-      "image": "images/resource/tour-5.jpg",
+      "image": "images/resource/activities/hussaini-bridge.webp",
       "summary": "Cross one of the most photographed rope bridges in the world, over the Hunza river at Hussaini. Widely spaced planks, a long span, and a lot of wind."
     },
     {
@@ -21,7 +21,7 @@
       "location": "Gojal, Hunza",
       "duration": "Half day",
       "price": "PKR 6,000",
-      "image": "images/resource/tour-10.jpg",
+      "image": "images/resource/activities/attabad-boating.webp",
       "summary": "A boat out onto the turquoise lake formed by the 2010 landslide, with the drowned section of the old Karakoram Highway still visible below the surface."
     },
     {
@@ -30,7 +30,7 @@
       "location": "Naltar, Ghizer",
       "duration": "Full day",
       "price": "PKR 12,000",
-      "image": "images/resource/tour-7.jpg",
+      "image": "images/resource/activities/naltar-skiing.webp",
       "summary": "Lift-served skiing at the Air Force resort above Naltar - the most accessible skiing in Pakistan. Beginners upward; hire and instruction arranged locally."
     },
     {
@@ -39,7 +39,7 @@
       "location": "Nagar Valley",
       "duration": "Full day",
       "price": "PKR 7,500",
-      "image": "images/resource/tour-11.jpg",
+      "image": "images/resource/activities/hopper-glacier.webp",
       "summary": "Stand on a glacier twenty minutes from the road. The Hopper (Bualtar) glacier is black with moraine and genuinely enormous."
     },
     {
@@ -48,7 +48,7 @@
       "location": "Karimabad, Hunza",
       "duration": "Half day",
       "price": "PKR 3,500",
-      "image": "images/resource/tour-12.jpg",
+      "image": "images/resource/activities/cherry-blossom-walk.webp",
       "summary": "Guided walks through the apricot and cherry orchards in late March and April, when the whole valley floor turns white and pink. Seasonal."
     },
     {
@@ -57,7 +57,7 @@
       "location": "Phander, Ghizer",
       "duration": "Full day",
       "price": "PKR 9,000",
-      "image": "images/resource/tour-13.jpg",
+      "image": "images/resource/activities/phander-trout-fishing.webp",
       "summary": "The Ghizer river and Phander Lake hold good brown trout. Permits, rods and a local guide who knows where the fish actually are."
     }
   ]

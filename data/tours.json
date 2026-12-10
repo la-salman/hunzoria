@@ -18,7 +18,8 @@
       "altitude": "2,400 m",
       "price": "PKR 145,000",
       "price_note": "/person",
-      "image": "images/resource/tour-1.jpg",
+      "image": "images/resource/tours/hunza-valley-explorer.webp",
+      "banner": "images/background/tours/hunza-valley-explorer-banner.webp",
       "summary": "A week in the Hunza valley at an unhurried pace - Karimabad, Baltit and Altit forts, Attabad Lake, Passu Cones and the Hussaini suspension bridge, with time to actually sit and drink tea.",
       "intro": [
         "Hunza is the valley most people picture when they imagine northern Pakistan: terraced apricot orchards stacked against 7,000-metre peaks, and a pace of life that rewards staying still. This trip is built around that pace. We base ourselves in Karimabad for several nights rather than moving hotels every day, and take day trips out from there.",
@@ -53,7 +54,7 @@
         { "day": "Day 6", "title": "Karimabad at your own pace", "text": "A deliberately unscheduled day. Walk the Ultar Nala trail, visit a local workshop, or do very little." },
         { "day": "Day 7", "title": "Return to Gilgit", "text": "Drive back down the KKH to Gilgit for onward flights or the road to Islamabad." }
       ],
-      "gallery": ["images/resource/gallery-1.jpg", "images/resource/gallery-2.jpg", "images/resource/gallery-3.jpg"]
+      "gallery": ["images/resource/tours/gallery/hunza-valley-explorer-1.webp", "images/resource/tours/gallery/hunza-valley-explorer-2.webp", "images/resource/tours/gallery/hunza-valley-explorer-3.webp", "images/resource/tours/gallery/hunza-valley-explorer-4.webp"]
     },
     {
       "slug": "skardu-deosai-expedition",
@@ -65,7 +66,7 @@
       "altitude": "4,114 m",
       "price": "PKR 165,000",
       "price_note": "/person",
-      "image": "images/resource/tour-2.jpg",
+      "image": "images/resource/tours/skardu-deosai-expedition.webp",
       "summary": "Skardu, Shangrila and the Upper Kachura lakes, then over the Deosai Plains - the second-highest plateau in the world - with a night under canvas at Sheosar Lake.",
       "intro": [
         "Baltistan is a different landscape from Hunza: wider, drier, more lunar, with the Indus running through it and cold desert dunes outside Skardu town. This trip pairs the valley's lakes and forts with a crossing of the Deosai Plains, which sit above 4,000 metres and stay under snow for most of the year.",
@@ -101,7 +102,7 @@
         { "day": "Day 7", "title": "Astore to Skardu", "text": "Return leg with a stop at Manthokha waterfall." },
         { "day": "Day 8", "title": "Depart Skardu", "text": "Transfer for onward flights or the Skardu-Islamabad road." }
       ],
-      "gallery": ["images/resource/gallery-4.jpg", "images/resource/gallery-5.jpg", "images/resource/gallery-6.jpg"]
+      "gallery": ["images/resource/tours/gallery/skardu-deosai-expedition-1.webp", "images/resource/tours/gallery/skardu-deosai-expedition-2.webp", "images/resource/tours/gallery/skardu-deosai-expedition-3.webp", "images/resource/tours/gallery/skardu-deosai-expedition-4.webp", "images/resource/tours/gallery/skardu-deosai-expedition-5.webp", "images/resource/tours/gallery/skardu-deosai-expedition-6.webp", "images/resource/tours/gallery/skardu-deosai-expedition-7.webp"]
     },
     {
       "slug": "fairy-meadows-nanga-parbat",
@@ -113,7 +114,8 @@
       "altitude": "4,000 m",
       "price": "PKR 125,000",
       "price_note": "/person",
-      "image": "images/resource/tour-3.jpg",
+      "image": "images/resource/tours/fairy-meadows-nanga-parbat.webp",
+      "banner": "images/background/tours/fairy-meadows-nanga-parbat-banner.webp",
       "summary": "The classic walk in to Fairy Meadows, then a day hike to Beyal camp and the base camp viewpoint beneath the Raikot face of Nanga Parbat - the ninth-highest mountain on earth.",
       "intro": [
         "Getting to Fairy Meadows is part of the story: a jeep track up from Raikot Bridge that is genuinely exposed, then an hour or two on foot or by mule to the meadow itself. What waits at the top is a grass shelf at 3,300 metres with Nanga Parbat filling the entire southern sky.",
@@ -147,7 +149,7 @@
         { "day": "Day 5", "title": "Gilgit and Rakaposhi viewpoint", "text": "Gentler day - Gilgit bazaar, the Kargah Buddha carving, and the Rakaposhi viewpoint." },
         { "day": "Day 6", "title": "Depart Gilgit", "text": "Transfer to the airport or the road south." }
       ],
-      "gallery": ["images/resource/gallery-7.jpg", "images/resource/gallery-8.jpg", "images/resource/gallery-9.jpg"]
+      "gallery": ["images/resource/tours/gallery/fairy-meadows-nanga-parbat-1.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-2.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-3.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-4.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-5.webp", "images/resource/tours/gallery/fairy-meadows-nanga-parbat-6.webp"]
     },
     {
       "slug": "rakaposhi-base-camp-trek",
@@ -159,7 +161,8 @@
       "altitude": "3,500 m",
       "price": "PKR 98,000",
       "price_note": "/person",
-      "image": "images/resource/tour-4.jpg",
+      "image": "images/resource/tours/rakaposhi-base-camp-trek.webp",
+      "banner": "images/background/tours/rakaposhi-base-camp-trek-banner.webp",
       "summary": "A short, steep trek from Minapin in Nagar up to Hapakun and Tagafari, with Rakaposhi and Diran rising straight out of the glacier in front of camp.",
       "intro": [
         "Rakaposhi base camp is one of the best short treks in the Karakoram: three days of walking gets you to a meadow at 3,500 metres looking directly at a 7,788-metre face. The climb from Minapin is unrelenting on the first day, and then it opens out.",
@@ -192,7 +195,7 @@
         { "day": "Day 4", "title": "Descend to Minapin", "text": "Long descent all the way back to Minapin, around 6-7 hours." },
         { "day": "Day 5", "title": "Minapin to Gilgit", "text": "Drive back down the valley." }
       ],
-      "gallery": ["images/resource/gallery-10.jpg", "images/resource/gallery-11.jpg", "images/resource/gallery-12.jpg"]
+      "gallery": ["images/resource/tours/gallery/rakaposhi-base-camp-trek-1.webp", "images/resource/tours/gallery/rakaposhi-base-camp-trek-2.webp", "images/resource/tours/gallery/rakaposhi-base-camp-trek-3.webp"]
     },
     {
       "slug": "passu-glacier-hussaini-bridge",
@@ -204,7 +207,7 @@
       "altitude": "2,800 m",
       "price": "PKR 32,000",
       "price_note": "/person",
-      "image": "images/resource/tour-5.jpg",
+      "image": "images/resource/tours/passu-glacier-hussaini-bridge.webp",
       "summary": "A short upper-Hunza break: the Passu Cones, a walk to the glacier snout, and a crossing of the Hussaini suspension bridge over the Hunza river.",
       "intro": [
         "If you only have a couple of days, this is the stretch of the Karakoram Highway to spend them on. Upper Hunza between Gulmit and Passu has the Cathedral Ridge - the Passu Cones - on one side and the Batura and Passu glaciers on the other.",
@@ -228,7 +231,7 @@
         { "day": "Day 1", "title": "To Passu", "text": "Drive up from Karimabad, stopping at Attabad Lake and Gulmit. Afternoon walk to Borith Lake. Overnight Passu." },
         { "day": "Day 2", "title": "Glacier and bridge", "text": "Morning walk to the Passu Glacier viewpoint, then the Hussaini bridge before driving back down the valley." }
       ],
-      "gallery": ["images/resource/gallery-13.jpg", "images/resource/gallery-14.jpg", "images/resource/gallery-15.jpg"]
+      "gallery": ["images/resource/tours/gallery/passu-glacier-hussaini-bridge-1.webp", "images/resource/tours/gallery/passu-glacier-hussaini-bridge-2.webp", "images/resource/tours/gallery/passu-glacier-hussaini-bridge-3.webp"]
     },
     {
       "slug": "khunjerab-pass-border",
@@ -240,7 +243,8 @@
       "altitude": "4,693 m",
       "price": "PKR 55,000",
       "price_note": "/person",
-      "image": "images/resource/tour-6.jpg",
+      "image": "images/resource/tours/khunjerab-pass-border-gate.webp",
+      "banner": "images/background/tours/khunjerab-pass-border-banner.webp",
       "summary": "Up the Karakoram Highway to Khunjerab Pass at 4,693 metres - the highest paved border crossing in the world - through the Khunjerab National Park.",
       "intro": [
         "The road to Khunjerab is the reason a lot of people come to Pakistan in the first place. From Sost the highway climbs steadily through the national park, past Himalayan ibex country, to the border marker on the pass itself.",
@@ -266,7 +270,7 @@
         { "day": "Day 2", "title": "Khunjerab Pass", "text": "Early start to Sost and up through the national park to the pass. Time at the border marker, then back down to Passu or Sost." },
         { "day": "Day 3", "title": "Return to Karimabad", "text": "Drive back down the KKH with stops for photographs." }
       ],
-      "gallery": ["images/resource/gallery-16.jpg", "images/resource/gallery-17.jpg", "images/resource/gallery-18.jpg"]
+      "gallery": ["images/resource/tours/gallery/khunjerab-pass-border-1.webp", "images/resource/tours/gallery/khunjerab-pass-border-2.webp"]
     },
     {
       "slug": "naltar-valley-winter",
@@ -278,7 +282,8 @@
       "altitude": "3,000 m",
       "price": "PKR 135,000",
       "price_note": "/person",
-      "image": "images/resource/tour-7.jpg",
+      "image": "images/resource/tours/naltar-valley-winter.webp",
+      "banner": "images/background/tours/naltar-valley-winter-banner.webp",
       "summary": "A winter week in Naltar - pine forest, the coloured lakes under snow, and lift-served skiing at the Air Force resort, which is the most accessible skiing in Pakistan.",
       "intro": [
         "Naltar is a forested side valley an hour of rough jeep track above Gilgit, and in winter it is the best place in the country to ski. The Pakistan Air Force runs a small resort with a chairlift, and the surrounding slopes are wide, quiet and mostly empty.",
@@ -307,7 +312,7 @@
         { "day": "Day 5", "title": "Second ski day", "text": "Another day on the slopes, or a longer forest walk towards upper Naltar." },
         { "day": "Day 6", "title": "Return to Gilgit", "text": "Jeep back down and transfer for onward travel." }
       ],
-      "gallery": ["images/resource/gallery-19.jpg", "images/resource/gallery-20.jpg", "images/resource/gallery-21.jpg"]
+      "gallery": ["images/resource/tours/gallery/naltar-valley-winter-1.webp", "images/resource/tours/gallery/naltar-valley-winter-2.webp"]
     },
     {
       "slug": "k2-base-camp-concordia",
@@ -319,7 +324,7 @@
       "altitude": "5,150 m",
       "price": "PKR 495,000",
       "price_note": "/person",
-      "image": "images/resource/tour-8.jpg",
+      "image": "images/resource/tours/k2-base-camp-concordia.webp",
       "summary": "The full Baltoro glacier trek to Concordia and K2 base camp - three weeks in the greatest concentration of high peaks anywhere on earth. Serious expedition trekking.",
       "intro": [
         "Concordia is where the Baltoro and Godwin-Austen glaciers meet, and it is ringed by four of the world's fourteen 8,000-metre peaks. Getting there means roughly two weeks of walking on glacier and moraine, camping every night, with no road access and no easy exit.",
@@ -361,7 +366,7 @@
         { "day": "Day 17", "title": "Askole to Skardu", "text": "Jeep back to Skardu. Hot shower, real bed." },
         { "day": "Day 18", "title": "Depart Skardu", "text": "Fly or drive out." }
       ],
-      "gallery": ["images/resource/gallery-1.jpg", "images/resource/gallery-5.jpg", "images/resource/gallery-9.jpg"]
+      "gallery": ["images/resource/tours/gallery/k2-base-camp-concordia-1.webp", "images/resource/tours/gallery/k2-base-camp-concordia-2.webp", "images/resource/tours/gallery/k2-base-camp-concordia-3.webp", "images/resource/tours/gallery/k2-base-camp-concordia-4.webp", "images/resource/tours/gallery/k2-base-camp-concordia-5.webp", "images/resource/tours/gallery/k2-base-camp-concordia-6.webp", "images/resource/tours/gallery/k2-base-camp-concordia-7.webp", "images/resource/tours/gallery/k2-base-camp-concordia-8.webp", "images/resource/tours/gallery/k2-base-camp-concordia-9.webp"]
     }
   ]
 }
