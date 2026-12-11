@@ -76,6 +76,7 @@ CONTENT = {
     "asia-map": "Regional map",
     "north-america-map": "Regional map",
     "new-logo-web.webp": "Hunzoria",
+    "hiker-cutout.webp": "Hiker with a backpack and trekking poles climbing uphill",
     "sponsor-": "Partner logo",
     "about-thumb-": "Hunzoria guides in the mountains",
     "about-best-travel": "Two skiers with their gear on a snowfield below snow-capped peaks",
@@ -86,7 +87,7 @@ IMG = re.compile(r'<img\b[^>]*>')
 # Images visible the moment a page opens. These load immediately; everything
 # else gets loading="lazy" so the browser only fetches it when the visitor
 # scrolls near it.
-ABOVE_FOLD = ("new-logo-web.webp", "menu-icon", "main-slider/")
+ABOVE_FOLD = ("new-logo-web.webp", "menu-icon", "main-slider/", "hiker-cutout")
 
 
 _SIZE_CACHE: dict = {}
