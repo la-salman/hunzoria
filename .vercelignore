@@ -12,3 +12,8 @@ partials/
 data/
 build.sh
 *.md
+
+# Full-size originals; the site serves the smaller .webp versions
+images/backdrop-home.png
+images/hiker.jpeg
+images/new-logo.png

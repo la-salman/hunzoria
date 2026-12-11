@@ -409,3 +409,222 @@ img.lazy-fade.lazy-done {
     width: 100%;
     margin-top: 6px;
 }
+
+/* --------------------------------------------------------------------------
+   Homepage hero: night-time mountain photo with a cut-out hiker on the right.
+   The header gets its own white bar, because the dark logo and menu would
+   disappear against the sky.
+   -------------------------------------------------------------------------- */
+.main-header:has(~ .hero-home) {
+    position: relative;
+    background: #ffffff;
+    min-height: 187px;              /* holds the space when the menu sticks */
+}
+.main-header:has(~ .hero-home):not(.fixed-header) .header-upper {
+    position: relative;
+    top: 0;
+}
+@media only screen and (max-width: 1339px) {
+    .main-header:has(~ .hero-home) { min-height: 171px; }
+}
+@media only screen and (max-width: 767px) {
+    .main-header:has(~ .hero-home) { min-height: 155px; }
+}
+@media only screen and (max-width: 500px) {
+    .main-header:has(~ .hero-home) { min-height: 125px; }
+}
+/* very narrow phones: keep logo, Book Now and menu button on one row */
+@media only screen and (max-width: 374px) {
+    .main-header .main-box .logo-box .logo img,
+    .fixed-header .main-box .logo-box .logo img { max-width: calc(100vw - 256px); }
+}
+.banner-section.hero-home {
+    background: #101c22 url(../images/backdrop-home-web.webp) center 60% / cover no-repeat;
+}
+/* darker on the left, behind the text */
+.banner-section.hero-home .slide-item:before {
+    background: linear-gradient(90deg, rgba(6, 16, 22, 0.82) 0%, rgba(6, 16, 22, 0.55) 38%, rgba(6, 16, 22, 0) 68%);
+}
+.banner-section.hero-home .slide-item .content-box {
+    height: clamp(600px, calc(100vh - 180px), 860px);
+    padding: 40px 0;
+}
+.banner-section.hero-home .slide-item h1,
+.banner-section.hero-home .slide-item h2,
+.banner-section.hero-home .slide-item .text {
+    color: #ffffff;
+    text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+.banner-section.hero-home .slide-item h1 span {
+    color: #2fd6df;
+}
+.banner-section.hero-home .slide-item .text {
+    max-width: 540px;
+    font-size: 20px;
+    line-height: 1.7;
+}
+.banner-section.hero-home .slide-item .links-box {
+    padding-top: 40px;
+}
+.banner-section.hero-home .links-box .btn-style-one {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.75);
+}
+.banner-section.hero-home .links-box .btn-style-one:hover {
+    border-color: #1DC5CE;
+}
+.banner-section.hero-home .slide-item .banner-image {
+    left: auto;
+    right: 4%;
+    top: auto;
+    bottom: 0;
+    z-index: 2;
+    pointer-events: none;
+}
+/* slightly dimmed and cooled so the studio-lit hiker sits in the night scene */
+.banner-section.hero-home .slide-item .banner-image .image img {
+    display: block;
+    height: clamp(540px, calc(100vh - 230px), 780px);
+    max-height: none;
+    margin-bottom: 12px;
+    filter: brightness(0.86) saturate(0.88) drop-shadow(-14px 18px 22px rgba(0, 0, 0, 0.6));
+}
+@media only screen and (max-width: 1199px) {
+    .banner-section.hero-home .slide-item .banner-image { right: 2%; }
+    .banner-section.hero-home .slide-item .banner-image .image img { height: 520px; }
+    .banner-section.hero-home .slide-item .inner { max-width: 500px; }
+}
+@media only screen and (max-width: 991px) {
+    .banner-section.hero-home { background-position: 72% center; }
+    .banner-section.hero-home .slide-item:before { background: rgba(6, 16, 22, 0.55); }
+    .banner-section.hero-home .slide-item .content-box { height: 600px; }
+    .banner-section.hero-home .slide-item .inner,
+    .banner-section.hero-home .slide-item .text { margin-left: auto; margin-right: auto; text-align: center; }
+    .banner-section.hero-home .links-box > .clearfix { display: flex; justify-content: center; flex-wrap: wrap; }
+}
+
+/* Hero, blended version: the mountain sits on the left and melts into a deep
+   night-blue background, so the photo has no visible edge. The hiker stands
+   on the clear side with a soft glow behind. */
+.banner-section.hero-home {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background:
+        radial-gradient(ellipse 34% 62% at 76% 52%, rgba(47, 214, 223, 0.24) 0%, rgba(47, 214, 223, 0.07) 55%, transparent 100%),
+        #0b1a21;
+}
+.banner-section.hero-home::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 78%;
+    z-index: -1;
+    background: url(../images/backdrop-home-web.webp) 40% 60% / cover no-repeat;
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 42%, rgba(0, 0, 0, 0.6) 68%, transparent 100%);
+    mask-image: linear-gradient(90deg, #000 0%, #000 42%, rgba(0, 0, 0, 0.6) 68%, transparent 100%);
+    transform-origin: left center;
+    animation: hero-drift 24s ease-in-out infinite alternate;
+}
+.banner-section.hero-home .slide-item:before {
+    background: linear-gradient(90deg, rgba(6, 16, 22, 0.72) 0%, rgba(6, 16, 22, 0.42) 36%, transparent 62%);
+}
+
+/* Entrance: text rises in line by line, the hiker steps in from the right,
+   then keeps floating gently. */
+.hero-home .inner > * {
+    animation: hero-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.hero-home .inner > h2 { animation-delay: 0.2s; }
+.hero-home .inner > h1 { animation-delay: 0.35s; }
+.hero-home .inner > .text { animation-delay: 0.5s; }
+.hero-home .inner > .links-box { animation-delay: 0.65s; }
+.banner-section.hero-home .slide-item .banner-image {
+    animation: hero-enter 1.3s cubic-bezier(0.2, 0.7, 0.2, 1) 0.3s both;
+}
+.banner-section.hero-home .slide-item .banner-image .image {
+    animation: hero-float 5s ease-in-out 1.6s infinite;
+}
+@keyframes hero-rise {
+    from { opacity: 0; transform: translateY(28px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes hero-enter {
+    from { opacity: 0; transform: translateX(120px); }
+    to   { opacity: 1; transform: translateX(0); }
+}
+@keyframes hero-float {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-16px); }
+}
+@keyframes hero-drift {
+    from { transform: scale(1); }
+    to   { transform: scale(1.07); }
+}
+
+/* Stacked layouts: no hiker, so the mountain covers the whole banner. */
+@media only screen and (max-width: 991px) {
+    .banner-section.hero-home::before {
+        width: 100%;
+        background-position: 72% center;
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+    .banner-section.hero-home .slide-item:before { background: rgba(6, 16, 22, 0.55); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .banner-section.hero-home::before,
+    .hero-home .inner > *,
+    .banner-section.hero-home .slide-item .banner-image,
+    .banner-section.hero-home .slide-item .banner-image .image {
+        animation: none;
+    }
+}
+
+/* Hero, white right side (desktop): mountain on the left fading into white,
+   hiker on the clean side. Delete this block to go back to the all-dark hero. */
+@media only screen and (min-width: 992px) {
+    .banner-section.hero-home { background: #ffffff; }
+    .banner-section.hero-home::before {
+        width: 68%;
+        background:
+            linear-gradient(90deg, rgba(6, 16, 22, 0.70) 0%, rgba(6, 16, 22, 0.48) 55%, rgba(6, 16, 22, 0.10) 100%),
+            url(../images/backdrop-home-web.webp) 40% 60% / cover no-repeat;
+        -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 62%, rgba(0, 0, 0, 0.55) 80%, transparent 100%);
+        mask-image: linear-gradient(90deg, #000 0%, #000 62%, rgba(0, 0, 0, 0.55) 80%, transparent 100%);
+    }
+    .banner-section.hero-home .slide-item:before { background: none; }
+    /* full daylight colour suits the white side */
+    .banner-section.hero-home .slide-item .banner-image .image img {
+        filter: drop-shadow(-8px 16px 20px rgba(10, 30, 40, 0.22));
+    }
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+    .banner-section.hero-home::before { width: 76%; }
+}
+
+/* Hero on phones: no photo. Light background, dark text, outlined buttons. */
+@media only screen and (max-width: 767px) {
+    .banner-section.hero-home { background: #f9fcff; }
+    .banner-section.hero-home::before { display: none; }
+    .banner-section.hero-home .slide-item:before { background: none; }
+    .banner-section.hero-home .slide-item h1,
+    .banner-section.hero-home .slide-item h1 span,
+    .banner-section.hero-home .slide-item h2 {
+        color: #10221B;
+        text-shadow: none;
+    }
+    .banner-section.hero-home .slide-item .text {
+        color: #333333;
+        text-shadow: none;
+        font-size: 16px;
+    }
+    .banner-section.hero-home .links-box .btn-style-one,
+    .banner-section.hero-home .links-box .btn-style-two {
+        color: #1DC5CE;
+        background: transparent;
+        border: 1px solid #1DC5CE;
+    }
+}
