@@ -269,7 +269,7 @@ def team_card(person: dict, grid: bool = True) -> str:
     i = " " * 20
     # Inside an Owl carousel the slide supplies the width. Bootstrap column
     # classes on top of that shrink each card to a third of its slide.
-    cols = " col-lg-3 col-md-6 col-sm-12" if grid else ""
+    cols = " col-lg-4 col-md-6 col-sm-12" if grid else ""
     call = ""
     if person.get("phone"):
         call = f"""

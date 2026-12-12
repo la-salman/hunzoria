@@ -685,3 +685,8 @@ img.lazy-fade.lazy-done {
 .inner-banner .bread-crumb {
     text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
 }
+
+/* Keep a short last row of team cards centred */
+.row:has(> .team-block-one) {
+    justify-content: center;
+}
