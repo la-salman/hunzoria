@@ -12,6 +12,11 @@
       "image": "images/resource/team/sohail-ahmed-baig.webp"
     },
     {
+      "name": "Khalida Begum",
+      "role": "Guide",
+      "image": "images/resource/team/khalida-begum.webp"
+    },
+    {
       "name": "Saeed Khan",
       "role": "Guide",
       "image": "images/resource/team/saeed-khan.webp"
@@ -25,11 +30,6 @@
       "name": "Baber Khan",
       "role": "Guide",
       "image": "images/resource/team/baber-khan.webp"
-    },
-    {
-      "name": "Khalida Begum",
-      "role": "Guide",
-      "image": "images/resource/team/khalida-begum.webp"
     }
   ]
 }
