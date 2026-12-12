@@ -62,7 +62,7 @@ DESCRIPTIONS = {
 
 # Pages deliberately kept out of the sitemap.
 # The blog is hidden for now (see also the redirects in vercel.json).
-NOINDEX = {"404.html", "thank-you.html", "blog.html", "blog-single.html"}
+NOINDEX = {"404.html", "thank-you.html", "blog.html", "blog-single.html", "team-member.html"}
 
 
 def esc(text: str) -> str:

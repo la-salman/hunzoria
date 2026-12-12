@@ -537,7 +537,6 @@ img.lazy-fade.lazy-done {
 .hero-home .inner > * {
     animation: hero-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
 }
-.hero-home .inner > h2 { animation-delay: 0.2s; }
 .hero-home .inner > h1 { animation-delay: 0.35s; }
 .hero-home .inner > .text { animation-delay: 0.5s; }
 .hero-home .inner > .links-box { animation-delay: 0.65s; }
@@ -564,6 +563,24 @@ img.lazy-fade.lazy-done {
     to   { transform: scale(1.07); }
 }
 
+/* Headline: "Local Roots," then "Global Spirit" in the accent colour, both in Poppins */
+.banner-section.hero-home .slide-item h1.hero-title {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(38px, 4.6vw, 64px);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -0.015em;
+    text-transform: none;
+}
+.banner-section.hero-home .slide-item h1.hero-title span {
+    display: block;
+    font-size: 1.1em;
+    white-space: nowrap;
+}
+.banner-section.hero-home .slide-item .hero-title + .text {
+    margin-top: 24px;
+}
 /* Stacked layouts: no hiker, so the mountain covers the whole banner. */
 @media only screen and (max-width: 991px) {
     .banner-section.hero-home::before {
@@ -611,8 +628,7 @@ img.lazy-fade.lazy-done {
     .banner-section.hero-home::before { display: none; }
     .banner-section.hero-home .slide-item:before { background: none; }
     .banner-section.hero-home .slide-item h1,
-    .banner-section.hero-home .slide-item h1 span,
-    .banner-section.hero-home .slide-item h2 {
+    .banner-section.hero-home .slide-item h1.hero-title span {
         color: #10221B;
         text-shadow: none;
     }
@@ -627,4 +643,45 @@ img.lazy-fade.lazy-done {
         background: transparent;
         border: 1px solid #1DC5CE;
     }
+}
+
+/* The reviews slider that overlapped this section's bottom edge is gone */
+.features-section {
+    padding-bottom: 90px;
+    margin-bottom: 0;
+}
+
+/* Team cards with no call button: the name can use the full card width */
+.team-block-one .lower-box:not(:has(.phone)) {
+    padding-right: 20px;
+}
+.team-block-one .lower-box:not(:has(.phone)) h4 {
+    font-size: 19px;
+}
+
+/* The theme uppercases the top bar; keep the email address in small letters */
+.main-header .header-top .info li a[href^="mailto:"] {
+    text-transform: lowercase;
+}
+
+/* Inner page banners: the theme washed the top of each photo to white so the
+   menu could sit on it. The menu now has its own white bar, and the photo
+   starts below it with only a light shade behind the title. */
+.main-header:has(~ .inner-banner) {
+    position: relative;
+    background: #ffffff;
+}
+.main-header:has(~ .inner-banner):not(.fixed-header) .header-upper {
+    position: relative;
+    top: 0;
+}
+.inner-banner {
+    padding: clamp(110px, 10vw, 190px) 0 clamp(120px, 11vw, 200px);
+}
+.inner-banner .image-layer:before {
+    background: linear-gradient(180deg, rgba(6, 16, 22, 0.10) 0%, rgba(6, 16, 22, 0.28) 55%, rgba(6, 16, 22, 0.50) 100%);
+}
+.inner-banner .content-box h2,
+.inner-banner .bread-crumb {
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
 }

@@ -104,7 +104,7 @@ def whatsapp_number() -> str:
 
 WHATSAPP_NUMBER = whatsapp_number()
 
-# Displayed form of the same number, e.g. 923115598884 -> +92 311 559 8884
+# Displayed form of the same number, e.g. 923555478600 -> +92 355 547 8600
 DISPLAY_NUMBER = (
     f"+{WHATSAPP_NUMBER[:2]} {WHATSAPP_NUMBER[2:5]} "
     f"{WHATSAPP_NUMBER[5:8]} {WHATSAPP_NUMBER[8:]}"
@@ -239,9 +239,9 @@ def render(src: str, page_name: str, nav_items: str, footer: str) -> str:
         r'<ul class="info clearfix">.*?</ul>',
         '<ul class="info clearfix">\n'
         '                            <li><i class="icon fa fa-envelope"></i> '
-        '<a href="mailto:hello@hunzoria.com">hello@hunzoria.com</a></li>\n'
+        '<a href="mailto:hunzoriaadventures@gmail.com">hunzoriaadventures@gmail.com</a></li>\n'
         '                            <li><i class="icon fa fa-phone-circle"></i> '
-        '<a href="tel:+923115598884">+92 311 559 8884</a></li>\n'
+        '<a href="tel:+923555478600">+92 355 547 8600</a></li>\n'
         '                        </ul>',
         src,
         count=1,

@@ -3,6 +3,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/team-member", "destination": "/team", "permanent": false },
     { "source": "/blog", "destination": "/", "permanent": false },
     { "source": "/blog-single", "destination": "/", "permanent": false }
   ],
