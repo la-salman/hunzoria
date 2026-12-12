@@ -269,19 +269,22 @@ def team_card(person: dict, grid: bool = True) -> str:
     i = " " * 20
     # Inside an Owl carousel the slide supplies the width. Bootstrap column
     # classes on top of that shrink each card to a third of its slide.
-    cols = " col-lg-4 col-md-6 col-sm-12" if grid else ""
+    cols = " col-lg-3 col-md-6 col-sm-12" if grid else ""
+    call = ""
+    if person.get("phone"):
+        call = f"""
+{i}            <div class="phone">
+{i}                <a href="tel:{esc(person['phone'])}" class="theme-btn call-btn" aria-label="Call {esc(person['name'])}"><i class="icon"><img src="images/icons/phone-call.svg" alt="" title=""></i></a>
+{i}            </div>"""
     return f"""{i}<!--Block-->
 {i}<div class="team-block-one{cols}">
 {i}    <div class="inner-box">
 {i}        <div class="image-box">
-{i}            <div class="image"><a href="team-member.html"><img src="{esc(person['image'])}" alt="{esc(person['name'])}, {esc(person['role'])}" title="{esc(person['name'])}"></a></div>
+{i}            <div class="image"><img src="{esc(person['image'])}" alt="{esc(person['name'])}, {esc(person['role'])}" title="{esc(person['name'])}"></div>
 {i}        </div>
 {i}        <div class="lower-box">
-{i}            <h4><a href="team-member.html">{esc(person['name'])}</a></h4>
-{i}            <div class="designation">{esc(person['role'])}</div>
-{i}            <div class="phone">
-{i}                <a href="tel:{esc(person['phone'])}" class="theme-btn call-btn" aria-label="Call {esc(person['name'])}"><i class="icon"><img src="images/icons/phone-call.svg" alt="" title=""></i></a>
-{i}            </div>
+{i}            <h4>{esc(person['name'])}</h4>
+{i}            <div class="designation">{esc(person['role'])}</div>{call}
 {i}        </div>
 {i}    </div>
 {i}</div>"""
